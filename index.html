@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KaBhumM!!! — Water as Mirror · Virtual Experience</title>
+<meta name="description" content="KaBhumM!!! Climate Community Art Initiative — Aazhi / Azhi / Azhal. Art for the Coastal Commons. A virtual experience of the exhibition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&family=Noto+Sans+Malayalam:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="assets/seq/f_0001.webp">
+</head>
+<body class="locked">
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#mirror" class="brand" data-goto="mirror">KaBhumM<span>!!!</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open sitemap" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<nav class="sitemap" id="sitemap" aria-hidden="true">
+  <ol>
+    <li><a href="#mirror" data-goto="mirror"><i>01</i>Water as Mirror</a></li>
+    <li><a href="#crisis" data-goto="crisis"><i>02</i>The Crisis</a></li>
+    <li><a href="#art" data-goto="art"><i>03</i>Art for Coastal Commons</a></li>
+    <li><a href="#exhibition" data-goto="exhibition"><i>04</i>The Virtual Exhibition</a></li>
+    <li><a href="#evidence" data-goto="evidence"><i>05</i>The Water Leaves Evidence</a>
+      <div class="sub"><a href="#evidence" data-goto="evidence" data-panel="1">Who watches the Water?</a><a href="#evidence" data-goto="evidence" data-panel="2">Where does it Go?</a><a href="#evidence" data-goto="evidence" data-panel="3">Seasight</a></div></li>
+    <li><a href="#sandbox" data-goto="sandbox"><i>06</i>The Sandbox</a></li>
+    <li><a href="#grief" data-goto="grief"><i>07</i>Grief</a>
+      <div class="sub"><a href="#grief" data-goto="grief" data-panel="1">Where do we Go?</a></div></li>
+  </ol>
+  <p class="sitemap-foot">Aazhi · Azhi · Azhal — Ocean · Estuary · Grief</p>
+</nav>
+
+<aside class="dots" id="dots" aria-label="Section progress">
+  <a data-goto="mirror"><span>Water as Mirror</span></a>
+  <a data-goto="crisis"><span>The Crisis</span></a>
+  <a data-goto="art"><span>Art for Coastal Commons</span></a>
+  <a data-goto="exhibition"><span>The Virtual Exhibition</span></a>
+  <a data-goto="evidence"><span>The Water Leaves Evidence</span></a>
+  <a data-goto="sandbox"><span>The Sandbox</span></a>
+  <a data-goto="grief"><span>Grief</span></a>
+</aside>
+
+<main>
+
+<!-- ============ 01 WATER AS MIRROR (landing + image sequence) ============ -->
+<section id="mirror" class="mirror" data-section>
+  <div class="mirror-stage">
+    <canvas id="seq" aria-label="Water as Mirror — installation film, scroll to play"></canvas>
+    <video id="loop" class="loop" src="assets/video/loop.mp4" poster="assets/video/poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+    <div class="veil"></div>
+
+    <div class="hero" id="hero">
+      <p class="eyebrow">KaBhumM!!! &nbsp;·&nbsp; Climate Community Art Initiative</p>
+      <h1>Water <em>as</em> Mirror</h1>
+      <p class="ml" lang="ml">കണ്ണാടിയാകുന്ന ജലം</p>
+      <button class="enter" id="enterBtn">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" class="ring-bg"/><circle cx="60" cy="60" r="56" class="ring" id="ring"/></svg>
+        <span>Enter</span>
+      </button>
+      <p class="hint">The portal into KaBhumM!!! — through Radha Gomaty's tidal-flood-affected house</p>
+    </div>
+
+    <div class="captions" id="captions">
+      <p data-from="0.04" data-to="0.24"><small>Crossing</small>The visitor crosses the water<br>before being told what it means.</p>
+      <p data-from="0.30" data-to="0.50"><small>Inside the house</small>Objects become<br>the first witnesses.</p>
+      <p data-from="0.56" data-to="0.74"><small>കണ്ണാടിയാകുന്ന ജലം</small>Water as mirror.</p>
+      <p data-from="0.80" data-to="0.97"><small>After the water</small>The water has entered.<br><em>But what exactly has changed?</em></p>
+    </div>
+
+    <div class="seq-ui" id="seqUi">
+      <div class="scroll-cue"><span></span>Scroll to move through the water</div>
+      <button class="skip" data-goto="crisis">Skip intro ↓</button>
+      <div class="seq-bar"><i id="seqBar"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 THE CRISIS ============ -->
+<section id="crisis" class="crisis" data-section>
+  <div class="bg" data-speed="0.25" style="background-image:url(assets/img/flood-landscape.jpg)"></div>
+  <div class="shade"></div>
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="num">02</span>
+      <h2>The Crisis</h2>
+      <p class="kicker"><span lang="ml">കടൽ · കായൽ · കണ്ടൽ</span> Kadal · Kayal · Kandal — Sea · Estuary · Mangrove</p>
+    </header>
+
+    <div class="triad">
+      <article class="reveal" style="--d:0s">
+        <figure data-speed="-0.06"><img src="assets/img/kadal.webp" alt="Tidal water standing around the flood-affected house installation"></figure>
+        <h3>Kadal <span lang="ml">കടൽ</span></h3><p>Sea</p>
+      </article>
+      <article class="reveal" style="--d:.12s">
+        <figure data-speed="0.04"><img src="assets/img/water-screen.webp" alt="A painted folding screen of waves rising around figures"></figure>
+        <h3>Kayal <span lang="ml">കായൽ</span></h3><p>Estuary / backwaters</p>
+      </article>
+      <article class="reveal" style="--d:.24s">
+        <figure data-speed="-0.03"><img src="assets/img/installation-grass.webp" alt="An installation of earth and grasses around a wooden boat-form"></figure>
+        <h3>Kandal <span lang="ml">കണ്ടൽ</span></h3><p>Mangrove</p>
+      </article>
+    </div>
+
+    <div class="crisis-body">
+      <div class="reveal">
+        <p class="lead">In Kochi, Paravur and Vypin, tidal flooding has become a slow disaster. Saline water enters homes for nearly half the year, wearing away livelihoods, mobility, memory and safety.</p>
+        <p>Women, children, the elderly and the infirm carry the heaviest load — and yet this crisis remains largely absent from mainstream conversation.</p>
+      </div>
+      <dl class="stats reveal" style="--d:.15s">
+        <div><dt data-count="20000">0</dt><dd>households facing daily hardship</dd></div>
+        <div><dt>~6<small>mo</small></dt><dd>of the year villages stay flooded</dd></div>
+        <div><dt>3</dt><dd>ecosystems — sea, estuary, mangrove</dd></div>
+      </dl>
+    </div>
+    <ul class="tags reveal"><li>Tidal flooding</li><li>Saline water</li><li>Changing high tides</li><li>Homes</li><li>Livelihoods</li><li>Mobility</li><li>Memory</li><li>Safety</li></ul>
+    <p class="then reveal">The people who live, work and make their lives within this landscape. <b>Then: art.</b></p>
+  </div>
+</section>
+
+<!-- ============ 03 ART FOR COASTAL COMMONS ============ -->
+<section id="art" class="art" data-section>
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="num">03</span>
+      <h2>Art for <em>Coastal Commons</em></h2>
+      <p class="kicker">The artists begin with Kochi.</p>
+    </header>
+
+    <div class="kochi">
+      <div class="kochi-imgs">
+        <figure class="k1" data-speed="0.08"><img src="assets/img/kochi-sketch.webp" alt="Ink sketch of a coastal house under trees — Welcome to Kochi"></figure>
+        <figure class="k2" data-speed="-0.12"><img src="assets/img/sketch-wall.webp" alt="A wall of small sketches and paintings"></figure>
+      </div>
+      <div class="kochi-text reveal">
+        <p class="from">From place <span>→</span> to art</p>
+        <h3>Welcome to Kochi</h3>
+        <p class="by">Hariharan S. — the first artistic doorway into the place</p>
+        <p>The virtual exhibition opens outward from <em>Welcome to Kochi</em> into the artists and works that encountered this landscape — through fieldwork and dialogue with communities and scientists.</p>
+      </div>
+    </div>
+
+    <div class="why">
+      <div class="why-img" data-speed="0.1"><img src="assets/img/mirror-door.webp" alt="A woman and child reflected in a glass door at the exhibition"></div>
+      <div class="why-text reveal">
+        <p class="eyebrow">Why Aazhi / Azhi / Azhal?</p>
+        <blockquote>Sree Narayana Guru installed a full-length mirror in a temple, in place of an idol.</blockquote>
+        <p>KaBhumM!!! takes water as that mirror — a reflective surface that asks us to look at ourselves, and to find compassion as a way through grief. Artists, poets and visionaries become estuaries: openings that resist closure and affirm life.</p>
+        <p class="names"><span lang="ml">ആഴി</span> Aazhi — Ocean &nbsp;·&nbsp; <span lang="ml">അഴി</span> Azhi — Estuary &nbsp;·&nbsp; <span lang="ml">അഴൽ</span> Azhal — Grief</p>
+      </div>
+    </div>
+
+    <div class="curator reveal">
+      <p class="eyebrow">Conceived &amp; curated by</p>
+      <h3>Radha Gomaty</h3>
+      <p>Visual artist, poet, art educator, upcycler and actor.</p>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Participating artists">
+    <div class="track">
+      <span>Anchu Acharya · Arati M R · Baitha Rajiv · Biju Ibrahim · Blaise Joseph · E P Unny · Hariharan S · Jayasree P G · Krishand · Latheesh Lakshman · M R Vishnu Prasad · Prakasan K S · Sabitha Kadannapally · Salil Mohandas · Sunil A P · Sunil Raj · Sunil Vallarpadam · Aarcha Gowri · Anitha Sreejith · Deepa Palanad · Kalaamandalam Sudheesh · Pushpavathy Poypadathu · Sreejith Ramanan · Hanna Pathrose · Jaigopal Rao · Labeeb Jan S S · Latha Raman Jaigopal · Ravikrishnan · Sanjay Veerakumar · Soumini Raja · Vishnu K · Dr J Devika ·&nbsp;</span>
+      <span aria-hidden="true">Anchu Acharya · Arati M R · Baitha Rajiv · Biju Ibrahim · Blaise Joseph · E P Unny · Hariharan S · Jayasree P G · Krishand · Latheesh Lakshman · M R Vishnu Prasad · Prakasan K S · Sabitha Kadannapally · Salil Mohandas · Sunil A P · Sunil Raj · Sunil Vallarpadam · Aarcha Gowri · Anitha Sreejith · Deepa Palanad · Kalaamandalam Sudheesh · Pushpavathy Poypadathu · Sreejith Ramanan · Hanna Pathrose · Jaigopal Rao · Labeeb Jan S S · Latha Raman Jaigopal · Ravikrishnan · Sanjay Veerakumar · Soumini Raja · Vishnu K · Dr J Devika ·&nbsp;</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 THE VIRTUAL EXHIBITION ============ -->
+<section id="exhibition" class="exhibition" data-section>
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="num">04</span>
+      <h2>The Virtual Exhibition</h2>
+      <p class="kicker">Art is experienced as an encounter, not a gallery grid.</p>
+    </header>
+
+    <div class="rooms">
+      <button class="room reveal" style="--d:0s" data-room="0"><img src="assets/img/flooded-house.webp" alt=""><span class="r-label"><b>Installation</b><i>Click to enter</i></span></button>
+      <button class="room reveal" style="--d:.08s" data-room="1"><img src="assets/img/mural-screen.webp" alt=""><span class="r-label"><b>Visual Art</b><i>Click to enter</i></span></button>
+      <button class="room reveal" style="--d:.16s" data-room="2"><img src="assets/img/performance.webp" alt=""><span class="r-label"><b>Movement / Performance</b><i>Click to enter</i></span></button>
+      <button class="room reveal" style="--d:.04s" data-room="3"><img src="assets/img/gallery-red.webp" alt=""><span class="r-label"><b>Poetry / Sound</b><i>Click to enter</i></span></button>
+      <button class="room reveal" style="--d:.12s" data-room="4"><img src="assets/img/film-installation.webp" alt=""><span class="r-label"><b>Film / Documentary</b><i>Click to enter</i></span></button>
+      <button class="room reveal" style="--d:.2s" data-room="5"><img src="assets/img/cycle-installation.webp" alt=""><span class="r-label"><b>Participatory / Mixed Media</b><i>Click to enter</i></span></button>
+    </div>
+
+    <div class="ex-foot reveal">
+      <p><b>First edition</b> — Kerala Museum MNF, Kochi · 24 September – 19 October 2025, with public discourses.</p>
+      <a class="btn ghost" href="#" id="catalogueBtn">Open the Catalogue (flipbook)</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 THE WATER LEAVES EVIDENCE (horizontal) ============ -->
+<section id="evidence" class="hscroll evidence" data-section data-panels="4">
+  <div class="h-sticky">
+    <div class="subnav" role="tablist">
+      <button data-panel="0" class="on">The Water Leaves Evidence</button>
+      <button data-panel="1">Who watches the Water?</button>
+      <button data-panel="2">Where does it Go?</button>
+      <button data-panel="3">Seasight</button>
+    </div>
+    <div class="h-track">
+
+      <!-- 5.0 intro -->
+      <div class="panel p-intro">
+        <div class="bg" style="background-image:url(assets/img/map-artwork.webp)"></div>
+        <div class="shade"></div>
+        <div class="panel-in">
+          <span class="num">05</span>
+          <h2>The Water<br>Leaves Evidence</h2>
+          <p class="kicker">From encounter to observation.</p>
+          <div class="flow">
+            <div><b>Community observations</b><span>Tidal calendars / field observations</span></div>
+            <div><b>Hyperlocal flood mapping</b><span>Map layers emerge from community-sourced evidence</span></div>
+          </div>
+          <p class="chain">People observe <i>→</i> data accumulates <i>→</i> patterns become visible</p>
+          <p class="swipe">Keep scrolling <span>→</span></p>
+        </div>
+      </div>
+
+      <!-- 5.1 who watches the water -->
+      <div class="panel p-cal">
+        <div class="panel-in two">
+          <div class="cal-box">
+            <div class="cal-head">
+              <button class="cal-nav" id="calPrev" aria-label="Previous month">‹</button>
+              <h4 id="calTitle">Tidal Calendar</h4>
+              <button class="cal-nav" id="calNext" aria-label="Next month">›</button>
+            </div>
+            <div class="cal-dow"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="cal-legend"><span class="l0">Dry</span><span class="l1">Ankle</span><span class="l2">Knee</span><span class="l3">Inside home</span></div>
+            <p class="sample">Illustrative entries — to be replaced with ultra-HD scans of the community tidal calendars.</p>
+          </div>
+          <div class="cal-side">
+            <p class="eyebrow">5.1</p>
+            <h3>Who watches<br>the Water?</h3>
+            <p class="big">Observation <em>became</em> evidence —</p>
+            <p>and evidence became a way of being heard. Click a date to read what was recorded.</p>
+            <div class="obs" id="obs"><p class="obs-empty">Select a marked date</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5.2 where does it go -->
+      <div class="panel p-map">
+        <div class="panel-in two">
+          <div class="map-box">
+            <svg id="floodMap" viewBox="0 0 600 460" role="img" aria-label="Interactive tidal flood map (illustrative)">
+              <defs>
+                <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7fc8c0" stroke-width="1.4"/></pattern>
+              </defs>
+              <rect width="600" height="460" fill="#0e1b20"/>
+              <!-- sea -->
+              <path d="M0 0 H150 C130 80 160 140 120 210 C90 270 120 340 80 460 H0Z" fill="#132c35"/>
+              <!-- land -->
+              <path d="M150 0 H600 V460 H80 C120 340 90 270 120 210 C160 140 130 80 150 0Z" fill="#1a2629"/>
+              <!-- backwaters / river -->
+              <path class="river" d="M600 70 C520 90 470 60 410 110 C360 150 330 130 290 170 C250 210 230 200 190 230 C160 250 140 240 120 210"/>
+              <path class="river thin" d="M410 110 C430 170 400 220 420 280 C440 340 400 380 430 460"/>
+              <path class="river thin" d="M290 170 C300 230 260 280 270 340 C280 390 240 420 250 460"/>
+              <!-- layers -->
+              <g class="layer" data-layer="earlier"><path d="M175 200 C210 180 260 170 300 190 C320 215 290 240 250 245 C210 250 180 235 175 200Z" fill="#c9a96e" fill-opacity=".45"/><path d="M390 95 C420 90 450 100 440 125 C425 145 395 140 385 120Z" fill="#c9a96e" fill-opacity=".45"/></g>
+              <g class="layer" data-layer="current"><path d="M160 190 C200 160 270 150 320 175 C350 200 330 250 280 265 C230 280 190 270 165 245 C150 225 150 205 160 190Z" fill="#d06b43" fill-opacity=".42"/><path d="M370 85 C420 70 470 90 460 135 C450 170 400 170 375 145 C360 125 360 100 370 85Z" fill="#d06b43" fill-opacity=".42"/><path d="M395 250 C430 240 450 270 440 300 C425 325 395 320 388 295Z" fill="#d06b43" fill-opacity=".42"/></g>
+              <g class="layer" data-layer="observed"><circle cx="205" cy="215" r="5"/><circle cx="240" cy="235" r="5"/><circle cx="275" cy="200" r="5"/><circle cx="300" cy="245" r="5"/><circle cx="395" cy="110" r="5"/><circle cx="430" cy="140" r="5"/><circle cx="415" cy="285" r="5"/><circle cx="262" cy="330" r="5"/><circle cx="185" cy="250" r="5"/><circle cx="445" cy="105" r="5"/></g>
+              <g class="layer" data-layer="hightide"><path d="M140 180 C200 130 300 120 350 165 C390 210 360 290 290 300 C220 310 170 300 140 260 C125 235 125 200 140 180Z" fill="url(#hatch)" fill-opacity=".7"/><path d="M355 70 C420 45 500 75 480 145 C465 200 395 200 360 160 C340 130 340 95 355 70Z" fill="url(#hatch)" fill-opacity=".7"/><path d="M380 235 C440 220 470 270 455 315 C440 350 390 345 378 305Z" fill="url(#hatch)" fill-opacity=".7"/><path d="M240 310 C280 300 300 330 290 360 C275 385 240 380 232 350Z" fill="url(#hatch)" fill-opacity=".7"/></g>
+              <!-- labels -->
+              <g class="labels">
+                <text x="60" y="120">ARABIAN SEA</text>
+                <text x="215" y="160">North Paravur</text>
+                <text x="390" y="60">Puthenvelikkara</text>
+                <text x="140" y="345">Vypin</text>
+                <text x="330" y="420">Kochi →</text>
+              </g>
+            </svg>
+            <p class="sample">Illustrative layers — to be connected to the hyperlocal flood-mapping dataset.</p>
+          </div>
+          <div class="map-side">
+            <p class="eyebrow">5.2</p>
+            <h3>When the water moves,<br>where does it go?</h3>
+            <p>The hyperlocal tidal-flood map becomes explorable. Toggle the layers to see the spread, frequency and changing reach of tidal flooding.</p>
+            <div class="toggles" id="toggles">
+              <button data-layer="earlier"><i class="sw s-earlier"></i>Earlier flooding</button>
+              <button data-layer="current" class="on"><i class="sw s-current"></i>Current flooding</button>
+              <button data-layer="observed" class="on"><i class="sw s-observed"></i>Observed flooding</button>
+              <button data-layer="hightide"><i class="sw s-hightide"></i>High-tide levels</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5.3 seasight -->
+      <div class="panel p-sea">
+        <div class="panel-in two">
+          <div class="dash">
+            <div class="dash-top"><b>SEASIGHT</b><span>Community-sourced observations + tidal gauge information</span><i class="live">● live sample</i></div>
+            <svg id="seaChart" viewBox="0 0 560 220" preserveAspectRatio="none"></svg>
+            <div class="dash-kpis">
+              <div><span>Peak tide (cm)</span><b id="kPeak">—</b></div>
+              <div><span>Observations</span><b id="kObs">—</b></div>
+              <div><span>Homes reporting water</span><b id="kHomes">—</b></div>
+            </div>
+            <p class="sample">Sample data for layout — to be connected to the Seasight dashboard.</p>
+          </div>
+          <div class="sea-side">
+            <p class="eyebrow">5.3</p>
+            <h3>Seasight</h3>
+            <p class="big">From observation to decision.</p>
+            <ol class="steps" id="steps">
+              <li><b>Observe</b><span>community observations</span></li>
+              <li><b>Map</b><span>hyperlocal mapping</span></li>
+              <li><b>Interpret</b><span>patterns become visible</span></li>
+              <li><b>Act</b><span>knowledge becomes actionable</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="h-progress"><i></i></div>
+  </div>
+</section>
+
+<!-- ============ 06 THE SANDBOX ============ -->
+<section id="sandbox" class="sandbox" data-section>
+  <div class="sand-img" data-speed="0.18"><img src="assets/img/sandbox.webp" alt="An augmented-reality sandbox projecting topography and water onto sand"></div>
+  <div class="shade"></div>
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="num">06</span>
+      <h2>The Sandbox</h2>
+      <p class="kicker">A special science exhibit: water, terrain and movement.</p>
+    </header>
+    <p class="flood-line">
+      <span class="reveal" style="--d:0s">The flood</span>
+      <span class="reveal" style="--d:.2s"><em>does not follow</em></span>
+      <span class="reveal" style="--d:.4s">the path of the river.</span>
+    </p>
+    <p class="credit reveal">Exhibit on loan from Visvesvaraya Science Museum, Bengaluru</p>
+  </div>
+</section>
+
+<!-- ============ 07 GRIEF (horizontal) ============ -->
+<section id="grief" class="hscroll grief" data-section data-panels="2">
+  <div class="h-sticky">
+    <div class="subnav" role="tablist">
+      <button data-panel="0" class="on">Grief</button>
+      <button data-panel="1">Where do we Go?</button>
+    </div>
+    <div class="h-track">
+
+      <div class="panel p-grief">
+        <div class="panel-in">
+          <div class="grief-head">
+            <span class="num">07</span>
+            <h2>Grief <span lang="ml">അഴൽ</span></h2>
+            <p class="kicker">Where art and science meet to understand and communicate what the crisis leaves behind.</p>
+          </div>
+          <div class="g-cards">
+            <figure><img src="assets/img/depths-of-grief-poster.webp" alt="The Depths of Grief science poster on a gallery wall"><figcaption><b>Science poster on grief</b>Evidence · extent · frequency · damage</figcaption></figure>
+            <figure><img src="assets/img/house-interior.webp" alt="Interior of the flood-affected house installation"><figcaption><b>Radha Gomaty — concept note</b>Reflection · loss · memory · care</figcaption></figure>
+            <figure><img src="assets/img/chain-brick.webp" alt="A rusted chain resting on bricks"><figcaption><b>Water / Mirror</b>Slow-moving water + installation stills</figcaption></figure>
+          </div>
+          <p class="question">How do we understand and communicate grief in a slow, repetitive climate crisis?</p>
+        </div>
+      </div>
+
+      <div class="panel p-where">
+        <div class="bg" style="background-image:url(assets/img/visitors.webp)"></div>
+        <div class="shade"></div>
+        <div class="panel-in">
+          <p class="eyebrow">7.1</p>
+          <h2>Where do we go<br><em>from here?</em></h2>
+          <p class="lead">The water does not stop at the edge of the exhibition.<br>Neither does the question.</p>
+          <div class="ctas">
+            <a href="#exhibition" data-goto="exhibition">Explore the archive</a>
+            <a href="#" class="cat-link">Read the catalogue</a>
+            <a href="#art" data-goto="art">Meet the artists</a>
+            <a href="#crisis" data-goto="crisis">Listen to communities</a>
+            <a href="#evidence" data-goto="evidence">Explore the science</a>
+            <a href="mailto:?subject=KaBhumM!!!">Take KaBhumM!!! elsewhere</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="h-progress"><i></i></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="f-brand">KaBhumM<span>!!!</span><small>Aazhi / Azhi / Azhal — Art for the Coastal Commons</small></div>
+    <p>A platform where art, science and community meet for climate action. Part of <b>Resilient Kochi</b> — with EQUINOCT, Community Resource Centre Puthenvelikkara and Resilient Destinations Foundation.</p>
+    <p class="f-small">© KaBhumM!!! Climate Community Art Initiative · <a href="https://kabhumm.com" target="_blank" rel="noopener">kabhumm.com</a></p>
+  </div>
+</footer>
+
+<!-- Artwork modal -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-card">
+    <button class="close" id="modalClose" aria-label="Close">×</button>
+    <div class="m-media"><img id="mImg" src="" alt=""></div>
+    <div class="m-info">
+      <p class="eyebrow" id="mCat"></p>
+      <h3 id="mTitle"></h3>
+      <dl>
+        <dt>Artist</dt><dd id="mArtist"></dd>
+        <dt>Title</dt><dd id="mWork"></dd>
+        <dt>Size</dt><dd id="mSize"></dd>
+      </dl>
+      <p id="mText"></p>
+      <div class="m-actions"><button>Listen</button><button>Watch</button><button>Explore</button></div>
+      <p class="sample">Artwork-specific media to be mapped.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
